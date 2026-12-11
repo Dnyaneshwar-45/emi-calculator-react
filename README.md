@@ -1,3 +1,4 @@
+
 # Finwise — EMI Calculator
 
 A responsive EMI calculator built with React and Vite.
@@ -53,3 +54,5 @@ For a 0% interest rate, EMI = P / n.
 
 ## Note
 This is an estimate for demonstration purposes. Actual lender calculations, fees, taxes and rounding rules may differ.
+# emi-calculator-react
+ a929e3ec0bfbec425e3f7c060c6b9d6493e1547c
